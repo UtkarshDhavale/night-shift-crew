@@ -1,0 +1,673 @@
+[2026-12-22T19:47:01.107Z] [MAIN] Starting scheduled Omega crew loop at the configured interval
+[2026-12-22T19:47:01.110Z] [MAIN] Starting Night Shift run 2026-12-22T19-00-00-000Z
+[2026-12-22T19:47:03.499Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 0
+[2026-12-22T19:47:03.503Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-22T19:47:04.290Z] [SCOUT] Found 20 open issues from SonarQube Cloud.
+[2026-12-22T19:47:04.294Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 1
+[2026-12-22T19:47:04.299Z] [TRIAGE] Triaging 20 issues...
+[2026-12-22T19:47:04.302Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-22T19:47:04.309Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 2
+[2026-12-22T19:47:04.314Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 3
+[2026-12-22T19:47:04.316Z] [OMEGA] Night Shift Scout and Triage checkpoint finished at superstep 3
+[2026-12-22T19:47:04.318Z] [STATE] Saved state night-shift-state
+[2026-12-22T19:47:04.322Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 0
+[2026-12-22T19:47:04.328Z] [REPORTER] Wrote morning report morning-report-2026-12-22t19-00-00-000z-7ade70dec0.md
+[2026-12-22T19:47:04.329Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 1
+[2026-12-22T19:47:04.334Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 2
+[2026-12-22T19:47:04.335Z] [OMEGA] Night Shift Reporter checkpoint finished at superstep 2
+[2026-12-22T19:47:04.336Z] [MAIN] Night Shift run 2026-12-22T19-00-00-000Z completed; report path recorded by Omega.
+[2026-12-22T19:47:04.336Z] [STATE] Saved state night-shift-state
+[2026-12-23T02:54:17.127Z] [MAIN] Starting scheduled Omega crew loop at the configured interval
+[2026-12-23T02:54:17.129Z] [MAIN] Starting Night Shift run 2026-12-23T02-00-00-000Z
+[2026-12-23T02:54:20.710Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 0
+[2026-12-23T02:54:20.714Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T02:54:21.227Z] [SCOUT] Found 20 open issues from SonarQube Cloud.
+[2026-12-23T02:54:21.233Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 1
+[2026-12-23T02:54:21.239Z] [TRIAGE] Triaging 20 issues...
+[2026-12-23T02:54:21.243Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T02:54:21.249Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 2
+[2026-12-23T02:54:21.252Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 3
+[2026-12-23T02:54:21.256Z] [OMEGA] Night Shift Scout and Triage checkpoint finished at superstep 3
+[2026-12-23T02:54:21.259Z] [STATE] Saved state night-shift-state
+[2026-12-23T02:54:21.265Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 0
+[2026-12-23T02:54:21.275Z] [REPORTER] Wrote morning report morning-report-2026-12-23t02-00-00-000z-613e3e7853.md
+[2026-12-23T02:54:21.278Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 1
+[2026-12-23T02:54:21.284Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 2
+[2026-12-23T02:54:21.288Z] [OMEGA] Night Shift Reporter checkpoint finished at superstep 2
+[2026-12-23T02:54:21.288Z] [MAIN] Night Shift run 2026-12-23T02-00-00-000Z completed; report path recorded by Omega.
+[2026-12-23T02:54:21.290Z] [STATE] Saved state night-shift-state
+[2026-12-23T03:34:09.369Z] [TRIAGE] Triaging 11 issues...
+[2026-12-23T03:34:09.380Z] [TRIAGE] Selected 8 issues after triage (configured maximum is 8).
+[2026-12-23T03:34:09.390Z] [TRIAGE] Triaging 11 issues...
+[2026-12-23T03:34:09.393Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T03:34:09.395Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T03:34:09.406Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 2).
+[2026-12-23T03:34:09.411Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 1).
+[2026-12-23T03:34:09.415Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T03:34:09.417Z] [FIXER] Running Tirion for ABC-1 with a configured provider profile
+[2026-12-23T03:34:09.421Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T03:34:09.422Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T03:34:09.422Z] [FIXER] Tirion rate limited; trying the next configured provider if available.
+[2026-12-23T03:34:09.423Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T03:34:09.425Z] [OMEGA] Tirion supervised session session-1 finished with succeeded
+[2026-12-23T03:34:09.428Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T03:34:09.430Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T03:34:09.431Z] [VERIFIER] SonarQube PR 13 status OK; targeted issue still open or unknown.
+[2026-12-23T03:34:10.543Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 0
+[2026-12-23T03:34:10.548Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 1
+[2026-12-23T03:34:10.549Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 2
+[2026-12-23T03:34:10.550Z] [OMEGA] Unit resume checkpoint finished at superstep 2
+[2026-12-23T03:34:51.752Z] [MAIN] Starting Night Shift run 2026-12-23T03-34-00-000Z
+[2026-12-23T03:34:51.754Z] [STATE] Loaded state night-shift-state
+[2026-12-23T03:34:53.837Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 0
+[2026-12-23T03:34:53.841Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T03:34:54.477Z] [SCOUT] Found 20 open issues from SonarQube Cloud.
+[2026-12-23T03:34:54.482Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 1
+[2026-12-23T03:34:54.487Z] [TRIAGE] Triaging 20 issues...
+[2026-12-23T03:34:54.488Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T03:34:54.491Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 2
+[2026-12-23T03:34:54.494Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 3
+[2026-12-23T03:34:54.496Z] [OMEGA] Night Shift Scout and Triage checkpoint finished at superstep 3
+[2026-12-23T03:34:54.497Z] [MAIN] Processing AaKdloUEdRLvphnYmwdU, attempt 1 of 2
+[2026-12-23T03:34:54.504Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 1 checkpoint after_superstep at superstep 0
+[2026-12-23T03:34:54.507Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T03:34:55.462Z] [FIXER] Running Tirion for AaKdloUEdRLvphnYmwdU with a configured provider profile
+[2026-12-23T03:35:20.440Z] [OMEGA] Tirion supervised session subagent_session_602d6bdd-85c5-4a40-b68f-6f41f5049f88 finished with failed
+[2026-12-23T03:35:20.441Z] [FIXER] Tirion failed; trying the next configured provider if available.
+[2026-12-23T03:35:20.455Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 1 checkpoint failed at superstep 1
+[2026-12-23T03:35:20.457Z] [MAIN] Issue AaKdloUEdRLvphnYmwdU attempt 1 failed: Omega workflow Issue AaKdloUEdRLvphnYmwdU attempt 1 ended with failed
+[2026-12-23T03:35:20.458Z] [STATE] Saved state night-shift-state
+[2026-12-23T03:35:20.458Z] [MAIN] Processing AaKdloUEdRLvphnYmwdU, attempt 2 of 2
+[2026-12-23T03:35:20.465Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 2 checkpoint after_superstep at superstep 0
+[2026-12-23T03:35:20.466Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T03:35:21.190Z] [FIXER] Running Tirion for AaKdloUEdRLvphnYmwdU with a configured provider profile
+[2026-12-23T03:35:45.202Z] [OMEGA] Tirion supervised session subagent_session_8c2255e0-4acc-4306-8a52-90b8bea21b5e finished with failed
+[2026-12-23T03:35:45.203Z] [FIXER] Tirion failed; trying the next configured provider if available.
+[2026-12-23T03:35:45.213Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 2 checkpoint failed at superstep 1
+[2026-12-23T03:35:45.216Z] [MAIN] Issue AaKdloUEdRLvphnYmwdU attempt 2 failed: Omega workflow Issue AaKdloUEdRLvphnYmwdU attempt 2 ended with failed
+[2026-12-23T03:35:45.217Z] [STATE] Saved state night-shift-state
+[2026-12-23T03:35:45.225Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 0
+[2026-12-23T03:35:45.230Z] [REPORTER] Wrote morning report morning-report-2026-12-23t03-34-00-000z-5b889dc425.md
+[2026-12-23T03:35:45.232Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 1
+[2026-12-23T03:35:45.235Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 2
+[2026-12-23T03:35:45.236Z] [OMEGA] Night Shift Reporter checkpoint finished at superstep 2
+[2026-12-23T03:35:45.237Z] [MAIN] Night Shift run 2026-12-23T03-34-00-000Z completed; report path recorded by Omega.
+[2026-12-23T03:39:23.962Z] [MAIN] Starting Night Shift run 2026-12-23T03-39-00-000Z
+[2026-12-23T03:39:23.964Z] [STATE] Loaded state night-shift-state
+[2026-12-23T03:39:25.894Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 0
+[2026-12-23T03:39:25.898Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T03:39:26.359Z] [SCOUT] Found 20 open issues from SonarQube Cloud.
+[2026-12-23T03:39:26.366Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 1
+[2026-12-23T03:39:26.376Z] [TRIAGE] Triaging 20 issues...
+[2026-12-23T03:39:26.378Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T03:39:26.382Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 2
+[2026-12-23T03:39:26.387Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 3
+[2026-12-23T03:39:26.390Z] [OMEGA] Night Shift Scout and Triage checkpoint finished at superstep 3
+[2026-12-23T03:39:26.392Z] [MAIN] Processing AaKdloUEdRLvphnYmwdU, attempt 1 of 2
+[2026-12-23T03:39:26.402Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 1 checkpoint after_superstep at superstep 0
+[2026-12-23T03:39:26.406Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T03:39:27.200Z] [FIXER] Running Tirion for AaKdloUEdRLvphnYmwdU with a configured provider profile
+[2026-12-23T03:39:39.663Z] [OMEGA] Tirion supervised session subagent_session_5e6fb68f-f290-4f72-bfa1-37e04c18beac finished with failed
+[2026-12-23T03:39:39.664Z] [FIXER] Tirion failed; trying the next configured provider if available.
+[2026-12-23T03:39:39.673Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 1 checkpoint failed at superstep 1
+[2026-12-23T03:39:39.677Z] [MAIN] Issue AaKdloUEdRLvphnYmwdU attempt 1 failed: Omega workflow Issue AaKdloUEdRLvphnYmwdU attempt 1 ended with failed
+[2026-12-23T03:39:39.679Z] [STATE] Saved state night-shift-state
+[2026-12-23T03:39:39.680Z] [MAIN] Processing AaKdloUEdRLvphnYmwdU, attempt 2 of 2
+[2026-12-23T03:39:39.685Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 2 checkpoint after_superstep at superstep 0
+[2026-12-23T03:39:39.686Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T03:39:40.663Z] [FIXER] Running Tirion for AaKdloUEdRLvphnYmwdU with a configured provider profile
+[2026-12-23T03:39:55.811Z] [OMEGA] Tirion supervised session subagent_session_3dce2384-4532-41e8-86bd-fda1296e6c52 finished with failed
+[2026-12-23T03:39:55.812Z] [FIXER] Tirion failed; trying the next configured provider if available.
+[2026-12-23T03:39:55.820Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 2 checkpoint failed at superstep 1
+[2026-12-23T03:39:55.822Z] [MAIN] Issue AaKdloUEdRLvphnYmwdU attempt 2 failed: Omega workflow Issue AaKdloUEdRLvphnYmwdU attempt 2 ended with failed
+[2026-12-23T03:39:55.823Z] [STATE] Saved state night-shift-state
+[2026-12-23T03:39:55.831Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 0
+[2026-12-23T03:39:55.837Z] [REPORTER] Wrote morning report morning-report-2026-12-23t03-39-00-000z-971748c75d.md
+[2026-12-23T03:39:55.838Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 1
+[2026-12-23T03:39:55.841Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 2
+[2026-12-23T03:39:55.843Z] [OMEGA] Night Shift Reporter checkpoint finished at superstep 2
+[2026-12-23T03:39:55.843Z] [MAIN] Night Shift run 2026-12-23T03-39-00-000Z completed; report path recorded by Omega.
+[2026-12-23T03:41:29.936Z] [MAIN] Starting Night Shift run 2026-12-23T03-41-00-000Z
+[2026-12-23T03:41:29.938Z] [STATE] Loaded state night-shift-state
+[2026-12-23T03:41:31.923Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 0
+[2026-12-23T03:41:31.926Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T03:41:32.325Z] [SCOUT] Found 20 open issues from SonarQube Cloud.
+[2026-12-23T03:41:32.331Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 1
+[2026-12-23T03:41:32.336Z] [TRIAGE] Triaging 20 issues...
+[2026-12-23T03:41:32.338Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T03:41:32.343Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 2
+[2026-12-23T03:41:32.347Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 3
+[2026-12-23T03:41:32.349Z] [OMEGA] Night Shift Scout and Triage checkpoint finished at superstep 3
+[2026-12-23T03:41:32.351Z] [MAIN] Processing AaKdloUEdRLvphnYmwdU, attempt 1 of 2
+[2026-12-23T03:41:32.356Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 1 checkpoint after_superstep at superstep 0
+[2026-12-23T03:41:32.360Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T03:41:33.115Z] [FIXER] Running Tirion for AaKdloUEdRLvphnYmwdU with a configured provider profile
+[2026-12-23T03:41:38.549Z] [OMEGA] Tirion supervised session subagent_session_52d9dd91-8731-47ab-ac7b-48b098efc577 finished with failed
+[2026-12-23T03:41:38.550Z] [FIXER] Tirion failed; trying the next configured provider if available.
+[2026-12-23T03:41:38.555Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 1 checkpoint failed at superstep 1
+[2026-12-23T03:41:38.556Z] [MAIN] Issue AaKdloUEdRLvphnYmwdU attempt 1 failed: Omega workflow Issue AaKdloUEdRLvphnYmwdU attempt 1 ended with failed
+[2026-12-23T03:41:38.557Z] [STATE] Saved state night-shift-state
+[2026-12-23T03:41:38.557Z] [MAIN] Processing AaKdloUEdRLvphnYmwdU, attempt 2 of 2
+[2026-12-23T03:41:38.560Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 2 checkpoint after_superstep at superstep 0
+[2026-12-23T03:41:38.561Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T03:41:39.524Z] [FIXER] Running Tirion for AaKdloUEdRLvphnYmwdU with a configured provider profile
+[2026-12-23T03:41:47.970Z] [OMEGA] Tirion supervised session subagent_session_c178942a-9c63-4c3b-9694-a5213c0bfabd finished with failed
+[2026-12-23T03:41:47.971Z] [FIXER] Tirion failed; trying the next configured provider if available.
+[2026-12-23T03:41:47.977Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 2 checkpoint failed at superstep 1
+[2026-12-23T03:41:47.981Z] [MAIN] Issue AaKdloUEdRLvphnYmwdU attempt 2 failed: Omega workflow Issue AaKdloUEdRLvphnYmwdU attempt 2 ended with failed
+[2026-12-23T03:41:47.982Z] [STATE] Saved state night-shift-state
+[2026-12-23T03:41:47.990Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 0
+[2026-12-23T03:41:47.993Z] [REPORTER] Wrote morning report morning-report-2026-12-23t03-41-00-000z-185f1d1791.md
+[2026-12-23T03:41:47.994Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 1
+[2026-12-23T03:41:47.996Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 2
+[2026-12-23T03:41:47.997Z] [OMEGA] Night Shift Reporter checkpoint finished at superstep 2
+[2026-12-23T03:41:47.997Z] [MAIN] Night Shift run 2026-12-23T03-41-00-000Z completed; report path recorded by Omega.
+[2026-12-23T03:50:12.251Z] [MAIN] Starting Night Shift run 2026-12-23T03-50-00-000Z
+[2026-12-23T03:50:12.255Z] [STATE] Loaded state night-shift-state
+[2026-12-23T03:50:14.835Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 0
+[2026-12-23T03:50:14.839Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T03:50:15.778Z] [SCOUT] Found 20 open issues from SonarQube Cloud.
+[2026-12-23T03:50:15.783Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 1
+[2026-12-23T03:50:15.789Z] [TRIAGE] Triaging 20 issues...
+[2026-12-23T03:50:15.791Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T03:50:15.801Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 2
+[2026-12-23T03:50:15.805Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 3
+[2026-12-23T03:50:15.807Z] [OMEGA] Night Shift Scout and Triage checkpoint finished at superstep 3
+[2026-12-23T03:50:15.809Z] [MAIN] Processing AaKdloUEdRLvphnYmwdU, attempt 1 of 2
+[2026-12-23T03:50:15.814Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 1 checkpoint after_superstep at superstep 0
+[2026-12-23T03:50:15.819Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T03:50:16.754Z] [FIXER] Running Tirion for AaKdloUEdRLvphnYmwdU with a configured provider profile
+[2026-12-23T03:50:22.864Z] [OMEGA] Tirion supervised session subagent_session_d171f590-22c0-4786-97ca-ab28b7da0427 finished with failed
+[2026-12-23T03:50:22.866Z] [FIXER] Tirion failed; trying the next configured provider if available.
+[2026-12-23T03:50:22.878Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 1 checkpoint failed at superstep 1
+[2026-12-23T03:50:22.880Z] [MAIN] Issue AaKdloUEdRLvphnYmwdU attempt 1 failed: Omega workflow Issue AaKdloUEdRLvphnYmwdU attempt 1 ended with failed
+[2026-12-23T03:50:22.881Z] [STATE] Saved state night-shift-state
+[2026-12-23T03:50:22.881Z] [MAIN] Processing AaKdloUEdRLvphnYmwdU, attempt 2 of 2
+[2026-12-23T03:50:22.888Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 2 checkpoint after_superstep at superstep 0
+[2026-12-23T03:50:22.889Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T03:50:23.800Z] [FIXER] Running Tirion for AaKdloUEdRLvphnYmwdU with a configured provider profile
+[2026-12-23T03:50:31.779Z] [OMEGA] Tirion supervised session subagent_session_9a39d308-da39-4de1-ae81-ae921e0cb900 finished with failed
+[2026-12-23T03:50:31.781Z] [FIXER] Tirion failed; trying the next configured provider if available.
+[2026-12-23T03:50:31.790Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 2 checkpoint failed at superstep 1
+[2026-12-23T03:50:31.792Z] [MAIN] Issue AaKdloUEdRLvphnYmwdU attempt 2 failed: Omega workflow Issue AaKdloUEdRLvphnYmwdU attempt 2 ended with failed
+[2026-12-23T03:50:31.793Z] [STATE] Saved state night-shift-state
+[2026-12-23T03:50:31.801Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 0
+[2026-12-23T03:50:31.804Z] [REPORTER] Wrote morning report morning-report-2026-12-23t03-50-00-000z-f29d5f55cf.md
+[2026-12-23T03:50:31.806Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 1
+[2026-12-23T03:50:31.808Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 2
+[2026-12-23T03:50:31.809Z] [OMEGA] Night Shift Reporter checkpoint finished at superstep 2
+[2026-12-23T03:50:31.809Z] [MAIN] Night Shift run 2026-12-23T03-50-00-000Z completed; report path recorded by Omega.
+[2026-12-23T03:51:48.103Z] [TRIAGE] Triaging 11 issues...
+[2026-12-23T03:51:48.113Z] [TRIAGE] Selected 8 issues after triage (configured maximum is 8).
+[2026-12-23T03:51:48.122Z] [TRIAGE] Triaging 11 issues...
+[2026-12-23T03:51:48.123Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T03:51:48.125Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T03:51:48.136Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 2).
+[2026-12-23T03:51:48.140Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 1).
+[2026-12-23T03:51:48.145Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T03:51:48.154Z] [FIXER] Running Tirion for ABC-1 with a configured provider profile
+[2026-12-23T03:51:48.156Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T03:51:48.157Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T03:51:48.158Z] [FIXER] Tirion rate limited; trying the next configured provider if available.
+[2026-12-23T03:51:48.158Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T03:51:48.159Z] [OMEGA] Tirion supervised session session-1 finished with succeeded
+[2026-12-23T03:51:48.162Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T03:51:48.163Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T03:51:48.164Z] [VERIFIER] SonarQube PR 13 status OK; targeted issue still open or unknown.
+[2026-12-23T03:51:49.232Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 0
+[2026-12-23T03:51:49.237Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 1
+[2026-12-23T03:51:49.238Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 2
+[2026-12-23T03:51:49.239Z] [OMEGA] Unit resume checkpoint finished at superstep 2
+[2026-12-23T03:52:47.431Z] [MAIN] Starting Night Shift run 2026-12-23T03-52-00-000Z
+[2026-12-23T03:52:47.435Z] [STATE] Loaded state night-shift-state
+[2026-12-23T03:52:49.792Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 0
+[2026-12-23T03:52:49.796Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T03:52:50.281Z] [SCOUT] Found 20 open issues from SonarQube Cloud.
+[2026-12-23T03:52:50.285Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 1
+[2026-12-23T03:52:50.290Z] [TRIAGE] Triaging 20 issues...
+[2026-12-23T03:52:50.292Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T03:52:50.295Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 2
+[2026-12-23T03:52:50.299Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 3
+[2026-12-23T03:52:50.301Z] [OMEGA] Night Shift Scout and Triage checkpoint finished at superstep 3
+[2026-12-23T03:52:50.302Z] [MAIN] Processing AaKdloUEdRLvphnYmwdU, attempt 1 of 2
+[2026-12-23T03:52:50.307Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 1 checkpoint after_superstep at superstep 0
+[2026-12-23T03:52:50.311Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T03:52:51.168Z] [FIXER] Running Tirion for AaKdloUEdRLvphnYmwdU with a configured provider profile
+[2026-12-23T03:52:59.436Z] [OMEGA] Tirion supervised session subagent_session_edda40b2-1f23-40b5-a1ae-f8d57d57df90 finished with failed
+[2026-12-23T03:52:59.437Z] [FIXER] Tirion failed; details unavailable in the session summary; trying the next configured provider if available.
+[2026-12-23T03:52:59.443Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 1 checkpoint failed at superstep 1
+[2026-12-23T03:52:59.444Z] [MAIN] Issue AaKdloUEdRLvphnYmwdU attempt 1 failed: Omega workflow Issue AaKdloUEdRLvphnYmwdU attempt 1 ended with failed
+[2026-12-23T03:52:59.445Z] [STATE] Saved state night-shift-state
+[2026-12-23T03:52:59.445Z] [MAIN] Processing AaKdloUEdRLvphnYmwdU, attempt 2 of 2
+[2026-12-23T03:52:59.448Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 2 checkpoint after_superstep at superstep 0
+[2026-12-23T03:52:59.449Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T03:53:00.247Z] [FIXER] Running Tirion for AaKdloUEdRLvphnYmwdU with a configured provider profile
+[2026-12-23T03:53:06.759Z] [OMEGA] Tirion supervised session subagent_session_50976408-d9ee-415d-ab20-e49a952b9fd3 finished with failed
+[2026-12-23T03:53:06.760Z] [FIXER] Tirion failed; details unavailable in the session summary; trying the next configured provider if available.
+[2026-12-23T03:53:06.765Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 2 checkpoint failed at superstep 1
+[2026-12-23T03:53:06.767Z] [MAIN] Issue AaKdloUEdRLvphnYmwdU attempt 2 failed: Omega workflow Issue AaKdloUEdRLvphnYmwdU attempt 2 ended with failed
+[2026-12-23T03:53:06.767Z] [STATE] Saved state night-shift-state
+[2026-12-23T03:53:06.771Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 0
+[2026-12-23T03:53:06.774Z] [REPORTER] Wrote morning report morning-report-2026-12-23t03-52-00-000z-e85e662fd4.md
+[2026-12-23T03:53:06.775Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 1
+[2026-12-23T03:53:06.778Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 2
+[2026-12-23T03:53:06.780Z] [OMEGA] Night Shift Reporter checkpoint finished at superstep 2
+[2026-12-23T03:53:06.781Z] [MAIN] Night Shift run 2026-12-23T03-52-00-000Z completed; report path recorded by Omega.
+[2026-12-23T03:54:50.387Z] [TRIAGE] Triaging 11 issues...
+[2026-12-23T03:54:50.398Z] [TRIAGE] Selected 8 issues after triage (configured maximum is 8).
+[2026-12-23T03:54:50.407Z] [TRIAGE] Triaging 11 issues...
+[2026-12-23T03:54:50.410Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T03:54:50.412Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T03:54:50.423Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 2).
+[2026-12-23T03:54:50.427Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 1).
+[2026-12-23T03:54:50.431Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T03:54:50.432Z] [FIXER] Running Tirion for ABC-1 with a configured provider profile
+[2026-12-23T03:54:50.436Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T03:54:50.437Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T03:54:50.437Z] [FIXER] Tirion rate limited; trying the next configured provider if available.
+[2026-12-23T03:54:50.438Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T03:54:50.440Z] [OMEGA] Tirion supervised session session-1 finished with succeeded
+[2026-12-23T03:54:50.443Z] [OMEGA] Tirion supervised session session-failed finished with failed
+[2026-12-23T03:54:50.444Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T03:54:50.447Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T03:54:50.448Z] [VERIFIER] SonarQube PR 13 status OK; targeted issue still open or unknown.
+[2026-12-23T03:54:51.574Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 0
+[2026-12-23T03:54:51.581Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 1
+[2026-12-23T03:54:51.582Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 2
+[2026-12-23T03:54:51.584Z] [OMEGA] Unit resume checkpoint finished at superstep 2
+[2026-12-23T03:57:11.076Z] [MAIN] Starting Night Shift run 2026-12-23T03-57-00-000Z
+[2026-12-23T03:57:11.077Z] [STATE] Loaded state night-shift-state
+[2026-12-23T03:57:13.042Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 0
+[2026-12-23T03:57:13.045Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T03:57:13.443Z] [SCOUT] Found 20 open issues from SonarQube Cloud.
+[2026-12-23T03:57:13.449Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 1
+[2026-12-23T03:57:13.454Z] [TRIAGE] Triaging 20 issues...
+[2026-12-23T03:57:13.456Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T03:57:13.460Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 2
+[2026-12-23T03:57:13.463Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 3
+[2026-12-23T03:57:13.465Z] [OMEGA] Night Shift Scout and Triage checkpoint finished at superstep 3
+[2026-12-23T03:57:13.466Z] [MAIN] Processing AaKdloUEdRLvphnYmwdU, attempt 1 of 2
+[2026-12-23T03:57:13.472Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 1 checkpoint after_superstep at superstep 0
+[2026-12-23T03:57:13.476Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T03:57:14.194Z] [FIXER] Running Tirion for AaKdloUEdRLvphnYmwdU with a configured provider profile
+[2026-12-23T03:57:22.598Z] [OMEGA] Tirion supervised session subagent_session_2bba7160-b81c-4044-9c47-723c14997880 finished with failed
+[2026-12-23T03:57:22.599Z] [FIXER] Tirion permission or approval denied; trying the next configured provider if available.
+[2026-12-23T03:57:22.607Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 1 checkpoint failed at superstep 1
+[2026-12-23T03:57:22.609Z] [MAIN] Issue AaKdloUEdRLvphnYmwdU attempt 1 failed: Omega workflow Issue AaKdloUEdRLvphnYmwdU attempt 1 ended with failed
+[2026-12-23T03:57:22.609Z] [STATE] Saved state night-shift-state
+[2026-12-23T03:57:22.610Z] [MAIN] Processing AaKdloUEdRLvphnYmwdU, attempt 2 of 2
+[2026-12-23T03:57:22.614Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 2 checkpoint after_superstep at superstep 0
+[2026-12-23T03:57:22.615Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T03:57:23.330Z] [FIXER] Running Tirion for AaKdloUEdRLvphnYmwdU with a configured provider profile
+[2026-12-23T03:57:30.244Z] [OMEGA] Tirion supervised session subagent_session_1d22b5aa-7e8a-42ef-9013-92c6dfc299ee finished with failed
+[2026-12-23T03:57:30.245Z] [FIXER] Tirion network access denied; trying the next configured provider if available.
+[2026-12-23T03:57:30.248Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 2 checkpoint failed at superstep 1
+[2026-12-23T03:57:30.249Z] [MAIN] Issue AaKdloUEdRLvphnYmwdU attempt 2 failed: Omega workflow Issue AaKdloUEdRLvphnYmwdU attempt 2 ended with failed
+[2026-12-23T03:57:30.250Z] [STATE] Saved state night-shift-state
+[2026-12-23T03:57:30.254Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 0
+[2026-12-23T03:57:30.257Z] [REPORTER] Wrote morning report morning-report-2026-12-23t03-57-00-000z-ab2643d9aa.md
+[2026-12-23T03:57:30.258Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 1
+[2026-12-23T03:57:30.260Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 2
+[2026-12-23T03:57:30.262Z] [OMEGA] Night Shift Reporter checkpoint finished at superstep 2
+[2026-12-23T03:57:30.262Z] [MAIN] Night Shift run 2026-12-23T03-57-00-000Z completed; report path recorded by Omega.
+[2026-12-23T03:58:52.296Z] [TRIAGE] Triaging 11 issues...
+[2026-12-23T03:58:52.307Z] [TRIAGE] Selected 8 issues after triage (configured maximum is 8).
+[2026-12-23T03:58:52.319Z] [TRIAGE] Triaging 11 issues...
+[2026-12-23T03:58:52.320Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T03:58:52.322Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T03:58:52.335Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 2).
+[2026-12-23T03:58:52.340Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 1).
+[2026-12-23T03:58:52.344Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T03:58:52.353Z] [FIXER] Running Tirion for ABC-1 with a configured provider profile
+[2026-12-23T03:58:52.357Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T03:58:52.358Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T03:58:52.359Z] [FIXER] Tirion rate limited; trying the next configured provider if available.
+[2026-12-23T03:58:52.359Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T03:58:52.361Z] [OMEGA] Tirion supervised session session-1 finished with succeeded
+[2026-12-23T03:58:52.364Z] [OMEGA] Tirion supervised session session-failed finished with failed
+[2026-12-23T03:58:52.366Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T03:58:52.367Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T03:58:52.368Z] [VERIFIER] SonarQube PR 13 status OK; targeted issue still open or unknown.
+[2026-12-23T03:58:53.491Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 0
+[2026-12-23T03:58:53.496Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 1
+[2026-12-23T03:58:53.498Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 2
+[2026-12-23T03:58:53.499Z] [OMEGA] Unit resume checkpoint finished at superstep 2
+[2026-12-23T04:00:25.124Z] [MAIN] Starting Night Shift run 2026-12-23T04-00-00-000Z
+[2026-12-23T04:00:25.126Z] [STATE] Loaded state night-shift-state
+[2026-12-23T04:00:27.158Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 0
+[2026-12-23T04:00:27.161Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T04:00:27.924Z] [SCOUT] Found 20 open issues from SonarQube Cloud.
+[2026-12-23T04:00:27.929Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 1
+[2026-12-23T04:00:27.935Z] [TRIAGE] Triaging 20 issues...
+[2026-12-23T04:00:27.936Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T04:00:27.939Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 2
+[2026-12-23T04:00:27.942Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 3
+[2026-12-23T04:00:27.944Z] [OMEGA] Night Shift Scout and Triage checkpoint finished at superstep 3
+[2026-12-23T04:00:27.945Z] [MAIN] Processing AaKdloUEdRLvphnYmwdU, attempt 1 of 2
+[2026-12-23T04:00:27.951Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 1 checkpoint after_superstep at superstep 0
+[2026-12-23T04:00:27.954Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T04:00:28.701Z] [FIXER] Running Tirion for AaKdloUEdRLvphnYmwdU with a configured provider profile
+[2026-12-23T04:00:45.678Z] [OMEGA] Tirion supervised session subagent_session_8bddf57e-ff07-4c58-b7b9-392818043c9d finished with succeeded
+[2026-12-23T04:00:45.704Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 1 checkpoint failed at superstep 1
+[2026-12-23T04:00:45.706Z] [MAIN] Issue AaKdloUEdRLvphnYmwdU attempt 1 failed: Omega workflow Issue AaKdloUEdRLvphnYmwdU attempt 1 ended with failed
+[2026-12-23T04:00:45.707Z] [STATE] Saved state night-shift-state
+[2026-12-23T04:00:45.707Z] [MAIN] Processing AaKdloUEdRLvphnYmwdU, attempt 2 of 2
+[2026-12-23T04:00:45.712Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 2 checkpoint after_superstep at superstep 0
+[2026-12-23T04:00:45.713Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T04:00:46.450Z] [FIXER] Running Tirion for AaKdloUEdRLvphnYmwdU with a configured provider profile
+[2026-12-23T04:01:04.149Z] [OMEGA] Tirion supervised session subagent_session_d19e66e9-5de7-475d-ac82-3efe7f449f16 finished with succeeded
+[2026-12-23T04:01:04.166Z] [OMEGA] Issue AaKdloUEdRLvphnYmwdU attempt 2 checkpoint failed at superstep 1
+[2026-12-23T04:01:04.167Z] [MAIN] Issue AaKdloUEdRLvphnYmwdU attempt 2 failed: Omega workflow Issue AaKdloUEdRLvphnYmwdU attempt 2 ended with failed
+[2026-12-23T04:01:04.168Z] [STATE] Saved state night-shift-state
+[2026-12-23T04:01:04.172Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 0
+[2026-12-23T04:01:04.175Z] [REPORTER] Wrote morning report morning-report-2026-12-23t04-00-00-000z-00dd6dd3fe.md
+[2026-12-23T04:01:04.176Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 1
+[2026-12-23T04:01:04.179Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 2
+[2026-12-23T04:01:04.180Z] [OMEGA] Night Shift Reporter checkpoint finished at superstep 2
+[2026-12-23T04:01:04.180Z] [MAIN] Night Shift run 2026-12-23T04-00-00-000Z completed; report path recorded by Omega.
+[2026-12-23T04:02:45.619Z] [TRIAGE] Triaging 12 issues...
+[2026-12-23T04:02:45.630Z] [TRIAGE] Selected 8 issues after triage (configured maximum is 8).
+[2026-12-23T04:02:45.640Z] [TRIAGE] Triaging 12 issues...
+[2026-12-23T04:02:45.641Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T04:02:45.645Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T04:02:45.663Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 2).
+[2026-12-23T04:02:45.694Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 1).
+[2026-12-23T04:02:45.702Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T04:02:45.706Z] [FIXER] Running Tirion for ABC-1 with a configured provider profile
+[2026-12-23T04:02:45.716Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T04:02:45.717Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T04:02:45.718Z] [FIXER] Tirion rate limited; trying the next configured provider if available.
+[2026-12-23T04:02:45.718Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T04:02:45.719Z] [OMEGA] Tirion supervised session session-1 finished with succeeded
+[2026-12-23T04:02:45.722Z] [OMEGA] Tirion supervised session session-failed finished with failed
+[2026-12-23T04:02:45.723Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T04:02:45.725Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T04:02:45.725Z] [VERIFIER] SonarQube PR 13 status OK; targeted issue still open or unknown.
+[2026-12-23T04:02:46.791Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 0
+[2026-12-23T04:02:46.796Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 1
+[2026-12-23T04:02:46.797Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 2
+[2026-12-23T04:02:46.798Z] [OMEGA] Unit resume checkpoint finished at superstep 2
+[2026-12-23T04:03:41.858Z] [MAIN] Starting Night Shift run 2026-12-23T04-03-00-000Z
+[2026-12-23T04:03:41.860Z] [STATE] Loaded state night-shift-state
+[2026-12-23T04:03:43.907Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 0
+[2026-12-23T04:03:43.911Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T04:03:44.337Z] [SCOUT] Found 20 open issues from SonarQube Cloud.
+[2026-12-23T04:03:44.342Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 1
+[2026-12-23T04:03:44.347Z] [TRIAGE] Triaging 20 issues...
+[2026-12-23T04:03:44.349Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T04:03:44.351Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 2
+[2026-12-23T04:03:44.355Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 3
+[2026-12-23T04:03:44.357Z] [OMEGA] Night Shift Scout and Triage checkpoint finished at superstep 3
+[2026-12-23T04:03:44.358Z] [MAIN] Processing AaKdloR9dRLvphnYmwdD, attempt 1 of 2
+[2026-12-23T04:03:44.363Z] [OMEGA] Issue AaKdloR9dRLvphnYmwdD attempt 1 checkpoint after_superstep at superstep 0
+[2026-12-23T04:03:44.368Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T04:03:45.144Z] [FIXER] Running Tirion for AaKdloR9dRLvphnYmwdD with a configured provider profile
+[2026-12-23T04:03:53.133Z] [OMEGA] Tirion supervised session subagent_session_6f1c8333-46ed-4c7a-af6a-8da42f845f1d finished with succeeded
+[2026-12-23T04:03:53.151Z] [FIXER] Tirion completed without changes for AaKdloR9dRLvphnYmwdD; no branch will be pushed and no PR will be opened.
+[2026-12-23T04:03:53.158Z] [OMEGA] Issue AaKdloR9dRLvphnYmwdD attempt 1 checkpoint failed at superstep 1
+[2026-12-23T04:03:53.159Z] [MAIN] Issue AaKdloR9dRLvphnYmwdD attempt 1 failed: Omega workflow Issue AaKdloR9dRLvphnYmwdD attempt 1 ended with failed
+[2026-12-23T04:03:53.160Z] [STATE] Saved state night-shift-state
+[2026-12-23T04:03:53.160Z] [MAIN] Processing AaKdloR9dRLvphnYmwdD, attempt 2 of 2
+[2026-12-23T04:03:53.163Z] [OMEGA] Issue AaKdloR9dRLvphnYmwdD attempt 2 checkpoint after_superstep at superstep 0
+[2026-12-23T04:03:53.164Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T04:03:53.864Z] [FIXER] Running Tirion for AaKdloR9dRLvphnYmwdD with a configured provider profile
+[2026-12-23T04:04:02.757Z] [OMEGA] Tirion supervised session subagent_session_08131077-c69a-4236-bdfc-d013288e1c97 finished with succeeded
+[2026-12-23T04:04:02.776Z] [FIXER] Tirion completed without changes for AaKdloR9dRLvphnYmwdD; no branch will be pushed and no PR will be opened.
+[2026-12-23T04:04:02.782Z] [OMEGA] Issue AaKdloR9dRLvphnYmwdD attempt 2 checkpoint failed at superstep 1
+[2026-12-23T04:04:02.783Z] [MAIN] Issue AaKdloR9dRLvphnYmwdD attempt 2 failed: Omega workflow Issue AaKdloR9dRLvphnYmwdD attempt 2 ended with failed
+[2026-12-23T04:04:02.784Z] [STATE] Saved state night-shift-state
+[2026-12-23T04:04:02.788Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 0
+[2026-12-23T04:04:02.792Z] [REPORTER] Wrote morning report morning-report-2026-12-23t04-03-00-000z-0c7cb0b9cb.md
+[2026-12-23T04:04:02.793Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 1
+[2026-12-23T04:04:02.795Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 2
+[2026-12-23T04:04:02.796Z] [OMEGA] Night Shift Reporter checkpoint finished at superstep 2
+[2026-12-23T04:04:02.797Z] [MAIN] Night Shift run 2026-12-23T04-03-00-000Z completed; report path recorded by Omega.
+[2026-12-23T04:07:24.549Z] [TRIAGE] Triaging 12 issues...
+[2026-12-23T04:07:24.563Z] [TRIAGE] Selected 8 issues after triage (configured maximum is 8).
+[2026-12-23T04:07:24.575Z] [TRIAGE] Triaging 12 issues...
+[2026-12-23T04:07:24.576Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T04:07:24.578Z] [TRIAGE] Triaging 4 issues...
+[2026-12-23T04:07:24.579Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T04:07:24.581Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T04:07:24.594Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 2).
+[2026-12-23T04:07:24.600Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 1).
+[2026-12-23T04:07:24.606Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T04:07:24.607Z] [FIXER] Running Tirion for ABC-1 with a configured provider profile
+[2026-12-23T04:07:24.610Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T04:07:24.611Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T04:07:24.613Z] [FIXER] Tirion rate limited; trying the next configured provider if available.
+[2026-12-23T04:07:24.614Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T04:07:24.615Z] [OMEGA] Tirion supervised session session-1 finished with succeeded
+[2026-12-23T04:07:24.619Z] [OMEGA] Tirion supervised session session-failed finished with failed
+[2026-12-23T04:07:24.620Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T04:07:24.624Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T04:07:24.625Z] [VERIFIER] SonarQube PR 13 status OK; targeted issue still open or unknown.
+[2026-12-23T04:07:25.744Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 0
+[2026-12-23T04:07:25.749Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 1
+[2026-12-23T04:07:25.750Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 2
+[2026-12-23T04:07:25.752Z] [OMEGA] Unit resume checkpoint finished at superstep 2
+[2026-12-23T04:08:03.285Z] [MAIN] Starting Night Shift run 2026-12-23T04-08-00-000Z
+[2026-12-23T04:08:03.287Z] [STATE] Loaded state night-shift-state
+[2026-12-23T04:08:05.559Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 0
+[2026-12-23T04:08:05.562Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T04:08:06.036Z] [SCOUT] Found 20 open issues from SonarQube Cloud.
+[2026-12-23T04:08:06.041Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 1
+[2026-12-23T04:08:06.046Z] [TRIAGE] Triaging 20 issues...
+[2026-12-23T04:08:06.048Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T04:08:06.051Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 2
+[2026-12-23T04:08:06.055Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 3
+[2026-12-23T04:08:06.057Z] [OMEGA] Night Shift Scout and Triage checkpoint finished at superstep 3
+[2026-12-23T04:08:06.058Z] [MAIN] Processing AaKdloT6dRLvphnYmwdF, attempt 1 of 2
+[2026-12-23T04:08:06.063Z] [OMEGA] Issue AaKdloT6dRLvphnYmwdF attempt 1 checkpoint after_superstep at superstep 0
+[2026-12-23T04:08:06.068Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T04:08:06.884Z] [FIXER] Running Tirion for AaKdloT6dRLvphnYmwdF with a configured provider profile
+[2026-12-23T04:08:24.516Z] [OMEGA] Tirion supervised session subagent_session_93b306c7-9649-4909-bd2b-eb7c6569af03 finished with succeeded
+[2026-12-23T04:08:24.532Z] [FIXER] Tirion completed without changes for AaKdloT6dRLvphnYmwdF; no branch will be pushed and no PR will be opened.
+[2026-12-23T04:08:24.539Z] [OMEGA] Issue AaKdloT6dRLvphnYmwdF attempt 1 checkpoint failed at superstep 1
+[2026-12-23T04:08:24.541Z] [MAIN] Issue AaKdloT6dRLvphnYmwdF attempt 1 failed: Omega workflow Issue AaKdloT6dRLvphnYmwdF attempt 1 ended with failed
+[2026-12-23T04:08:24.542Z] [STATE] Saved state night-shift-state
+[2026-12-23T04:08:24.542Z] [MAIN] Processing AaKdloT6dRLvphnYmwdF, attempt 2 of 2
+[2026-12-23T04:08:24.546Z] [OMEGA] Issue AaKdloT6dRLvphnYmwdF attempt 2 checkpoint after_superstep at superstep 0
+[2026-12-23T04:08:24.548Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T04:08:25.294Z] [FIXER] Running Tirion for AaKdloT6dRLvphnYmwdF with a configured provider profile
+[2026-12-23T04:09:11.249Z] [OMEGA] Tirion supervised session subagent_session_d8bf2aa7-9282-4971-8d31-045098f80b79 finished with succeeded
+[2026-12-23T04:09:11.268Z] [FIXER] Tirion completed without changes for AaKdloT6dRLvphnYmwdF; no branch will be pushed and no PR will be opened.
+[2026-12-23T04:09:11.277Z] [OMEGA] Issue AaKdloT6dRLvphnYmwdF attempt 2 checkpoint failed at superstep 1
+[2026-12-23T04:09:11.280Z] [MAIN] Issue AaKdloT6dRLvphnYmwdF attempt 2 failed: Omega workflow Issue AaKdloT6dRLvphnYmwdF attempt 2 ended with failed
+[2026-12-23T04:09:11.281Z] [STATE] Saved state night-shift-state
+[2026-12-23T04:09:11.289Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 0
+[2026-12-23T04:09:11.294Z] [REPORTER] Wrote morning report morning-report-2026-12-23t04-08-00-000z-ba8e47dffa.md
+[2026-12-23T04:09:11.302Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 1
+[2026-12-23T04:09:11.305Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 2
+[2026-12-23T04:09:11.307Z] [OMEGA] Night Shift Reporter checkpoint finished at superstep 2
+[2026-12-23T04:09:11.308Z] [MAIN] Night Shift run 2026-12-23T04-08-00-000Z completed; report path recorded by Omega.
+[2026-12-23T13:17:30.596Z] [MAIN] Starting Night Shift run 2026-12-23T13-17-00-000Z
+[2026-12-23T13:17:30.598Z] [STATE] Loaded state night-shift-state
+[2026-12-23T13:17:32.622Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 0
+[2026-12-23T13:17:32.625Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T13:17:33.060Z] [SCOUT] Found 20 open issues from SonarQube Cloud.
+[2026-12-23T13:17:33.064Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 1
+[2026-12-23T13:17:33.069Z] [TRIAGE] Triaging 20 issues...
+[2026-12-23T13:17:33.071Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T13:17:33.074Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 2
+[2026-12-23T13:17:33.078Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 3
+[2026-12-23T13:17:33.080Z] [OMEGA] Night Shift Scout and Triage checkpoint finished at superstep 3
+[2026-12-23T13:17:33.081Z] [MAIN] Processing AaKdloT6dRLvphnYmwdF, attempt 1 of 2
+[2026-12-23T13:17:33.086Z] [OMEGA] Issue AaKdloT6dRLvphnYmwdF attempt 1 checkpoint after_superstep at superstep 0
+[2026-12-23T13:17:33.090Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T13:17:34.168Z] [FIXER] Running Tirion for AaKdloT6dRLvphnYmwdF with a configured provider profile
+[2026-12-23T13:17:51.141Z] [OMEGA] Tirion supervised session subagent_session_489fb2d4-4c28-4ac4-9c82-fae795bc6641 finished with succeeded
+[2026-12-23T13:17:51.154Z] [FIXER] Tirion completed without changes for AaKdloT6dRLvphnYmwdF; no branch will be pushed and no PR will be opened.
+[2026-12-23T13:17:51.162Z] [OMEGA] Issue AaKdloT6dRLvphnYmwdF attempt 1 checkpoint failed at superstep 1
+[2026-12-23T13:17:51.164Z] [MAIN] Issue AaKdloT6dRLvphnYmwdF attempt 1 failed: Omega workflow Issue AaKdloT6dRLvphnYmwdF attempt 1 ended with failed
+[2026-12-23T13:17:51.165Z] [STATE] Saved state night-shift-state
+[2026-12-23T13:17:51.165Z] [MAIN] Processing AaKdloT6dRLvphnYmwdF, attempt 2 of 2
+[2026-12-23T13:17:51.169Z] [OMEGA] Issue AaKdloT6dRLvphnYmwdF attempt 2 checkpoint after_superstep at superstep 0
+[2026-12-23T13:17:51.170Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T13:17:51.943Z] [FIXER] Running Tirion for AaKdloT6dRLvphnYmwdF with a configured provider profile
+[2026-12-23T13:19:20.095Z] [OMEGA] Tirion supervised session subagent_session_2e9f03cd-ab87-40ba-9fde-e73901a204d8 finished with succeeded
+[2026-12-23T13:19:20.122Z] [FIXER] Tirion completed without changes for AaKdloT6dRLvphnYmwdF; no branch will be pushed and no PR will be opened.
+[2026-12-23T13:19:20.129Z] [OMEGA] Issue AaKdloT6dRLvphnYmwdF attempt 2 checkpoint failed at superstep 1
+[2026-12-23T13:19:20.131Z] [MAIN] Issue AaKdloT6dRLvphnYmwdF attempt 2 failed: Omega workflow Issue AaKdloT6dRLvphnYmwdF attempt 2 ended with failed
+[2026-12-23T13:19:20.132Z] [STATE] Saved state night-shift-state
+[2026-12-23T13:19:20.140Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 0
+[2026-12-23T13:19:20.145Z] [REPORTER] Wrote morning report morning-report-2026-12-23t13-17-00-000z-b1b2db6fff.md
+[2026-12-23T13:19:20.147Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 1
+[2026-12-23T13:19:20.150Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 2
+[2026-12-23T13:19:20.153Z] [OMEGA] Night Shift Reporter checkpoint finished at superstep 2
+[2026-12-23T13:19:20.153Z] [MAIN] Night Shift run 2026-12-23T13-17-00-000Z completed; report path recorded by Omega.
+[2026-12-23T13:41:51.489Z] [MAIN] Starting Night Shift run 2026-12-23T13-41-00-000Z
+[2026-12-23T13:41:51.491Z] [STATE] Loaded state night-shift-state
+[2026-12-23T13:41:53.594Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 0
+[2026-12-23T13:41:53.604Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T13:41:54.032Z] [SCOUT] Found 20 open issues from SonarQube Cloud.
+[2026-12-23T13:41:54.037Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 1
+[2026-12-23T13:41:54.042Z] [TRIAGE] Triaging 20 issues...
+[2026-12-23T13:41:54.044Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T13:41:54.047Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 2
+[2026-12-23T13:41:54.051Z] [OMEGA] Night Shift Scout and Triage checkpoint after_superstep at superstep 3
+[2026-12-23T13:41:54.053Z] [OMEGA] Night Shift Scout and Triage checkpoint finished at superstep 3
+[2026-12-23T13:41:54.054Z] [MAIN] Processing AaKdloT6dRLvphnYmwdF, attempt 1 of 2
+[2026-12-23T13:41:54.059Z] [OMEGA] Issue AaKdloT6dRLvphnYmwdF attempt 1 checkpoint after_superstep at superstep 0
+[2026-12-23T13:41:54.063Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T13:41:54.964Z] [FIXER] Running Tirion for AaKdloT6dRLvphnYmwdF with a configured provider profile
+[2026-12-23T13:43:21.054Z] [OMEGA] Tirion supervised session subagent_session_b5a3256c-fa0a-4722-a4df-a2968e27942b finished with succeeded
+[2026-12-23T13:43:21.076Z] [FIXER] Tirion completed without changes for AaKdloT6dRLvphnYmwdF; no branch will be pushed and no PR will be opened.
+[2026-12-23T13:43:21.092Z] [OMEGA] Issue AaKdloT6dRLvphnYmwdF attempt 1 checkpoint failed at superstep 1
+[2026-12-23T13:43:21.093Z] [MAIN] Issue AaKdloT6dRLvphnYmwdF attempt 1 failed: Omega workflow Issue AaKdloT6dRLvphnYmwdF attempt 1 ended with failed
+[2026-12-23T13:43:21.095Z] [STATE] Saved state night-shift-state
+[2026-12-23T13:43:21.095Z] [MAIN] Processing AaKdloT6dRLvphnYmwdF, attempt 2 of 2
+[2026-12-23T13:43:21.102Z] [OMEGA] Issue AaKdloT6dRLvphnYmwdF attempt 2 checkpoint after_superstep at superstep 0
+[2026-12-23T13:43:21.105Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T13:43:21.910Z] [FIXER] Running Tirion for AaKdloT6dRLvphnYmwdF with a configured provider profile
+[2026-12-23T13:43:50.594Z] [OMEGA] Tirion supervised session subagent_session_f21ca6e7-6ddb-469c-8382-8820563ab591 finished with succeeded
+[2026-12-23T13:43:50.609Z] [FIXER] Tirion completed without changes for AaKdloT6dRLvphnYmwdF; no branch will be pushed and no PR will be opened.
+[2026-12-23T13:43:50.617Z] [OMEGA] Issue AaKdloT6dRLvphnYmwdF attempt 2 checkpoint failed at superstep 1
+[2026-12-23T13:43:50.618Z] [MAIN] Issue AaKdloT6dRLvphnYmwdF attempt 2 failed: Omega workflow Issue AaKdloT6dRLvphnYmwdF attempt 2 ended with failed
+[2026-12-23T13:43:50.619Z] [STATE] Saved state night-shift-state
+[2026-12-23T13:43:50.626Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 0
+[2026-12-23T13:43:50.629Z] [REPORTER] Wrote morning report morning-report-2026-12-23t13-41-00-000z-c08f3ea435.md
+[2026-12-23T13:43:50.631Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 1
+[2026-12-23T13:43:50.632Z] [OMEGA] Night Shift Reporter checkpoint after_superstep at superstep 2
+[2026-12-23T13:43:50.633Z] [OMEGA] Night Shift Reporter checkpoint finished at superstep 2
+[2026-12-23T13:43:50.634Z] [MAIN] Night Shift run 2026-12-23T13-41-00-000Z completed; report path recorded by Omega.
+[2026-12-23T16:30:56.372Z] [TRIAGE] Triaging 12 issues...
+[2026-12-23T16:30:56.382Z] [TRIAGE] Selected 8 issues after triage (configured maximum is 8).
+[2026-12-23T16:30:56.392Z] [TRIAGE] Triaging 12 issues...
+[2026-12-23T16:30:56.393Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T16:30:56.396Z] [TRIAGE] Triaging 4 issues...
+[2026-12-23T16:30:56.397Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T16:30:56.399Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T16:30:56.411Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 2).
+[2026-12-23T16:30:56.414Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 1).
+[2026-12-23T16:30:56.418Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T16:30:56.422Z] [FIXER] Running Tirion for ABC-1 with a configured provider profile
+[2026-12-23T16:30:56.428Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T16:30:56.429Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T16:30:56.430Z] [FIXER] Tirion rate limited; trying the next configured provider if available.
+[2026-12-23T16:30:56.430Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T16:30:56.432Z] [OMEGA] Tirion supervised session session-1 finished with succeeded
+[2026-12-23T16:30:56.435Z] [OMEGA] Tirion supervised session session-failed finished with failed
+[2026-12-23T16:30:56.436Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T16:30:56.439Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T16:30:56.440Z] [VERIFIER] SonarQube PR 13 status OK; targeted issue still open or unknown.
+[2026-12-23T16:30:57.487Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 0
+[2026-12-23T16:30:57.494Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 1
+[2026-12-23T16:30:57.496Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 2
+[2026-12-23T16:30:57.497Z] [OMEGA] Unit resume checkpoint finished at superstep 2
+[2026-12-23T16:31:24.842Z] [TRIAGE] Triaging 12 issues...
+[2026-12-23T16:31:24.857Z] [TRIAGE] Selected 8 issues after triage (configured maximum is 8).
+[2026-12-23T16:31:24.868Z] [TRIAGE] Triaging 12 issues...
+[2026-12-23T16:31:24.869Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T16:31:24.871Z] [TRIAGE] Triaging 4 issues...
+[2026-12-23T16:31:24.872Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T16:31:24.873Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T16:31:24.885Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 2).
+[2026-12-23T16:31:24.889Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 1).
+[2026-12-23T16:31:24.893Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T16:31:24.895Z] [FIXER] Running Tirion for ABC-1 with a configured provider profile
+[2026-12-23T16:31:24.900Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T16:31:24.901Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T16:31:24.902Z] [FIXER] Tirion rate limited; trying the next configured provider if available.
+[2026-12-23T16:31:24.902Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T16:31:24.904Z] [OMEGA] Tirion supervised session session-1 finished with succeeded
+[2026-12-23T16:31:24.909Z] [OMEGA] Tirion supervised session session-failed finished with failed
+[2026-12-23T16:31:24.911Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T16:31:24.913Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T16:31:24.915Z] [VERIFIER] SonarQube PR 13 status OK; targeted issue still open or unknown.
+[2026-12-23T16:31:25.972Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 0
+[2026-12-23T16:31:25.979Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 1
+[2026-12-23T16:31:25.983Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 2
+[2026-12-23T16:31:25.985Z] [OMEGA] Unit resume checkpoint finished at superstep 2
+[2026-12-23T16:41:30.118Z] [TRIAGE] Triaging 12 issues...
+[2026-12-23T16:41:30.128Z] [TRIAGE] Selected 8 issues after triage (configured maximum is 8).
+[2026-12-23T16:41:30.139Z] [TRIAGE] Triaging 12 issues...
+[2026-12-23T16:41:30.140Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T16:41:30.142Z] [TRIAGE] Triaging 4 issues...
+[2026-12-23T16:41:30.142Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T16:41:30.144Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T16:41:30.156Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 2).
+[2026-12-23T16:41:30.159Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 1).
+[2026-12-23T16:41:30.163Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T16:41:30.164Z] [FIXER] Running Tirion for ABC-1 with a configured provider profile
+[2026-12-23T16:41:30.167Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T16:41:30.168Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T16:41:30.170Z] [FIXER] Tirion rate limited; trying the next configured provider if available.
+[2026-12-23T16:41:30.170Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T16:41:30.172Z] [OMEGA] Tirion supervised session session-1 finished with succeeded
+[2026-12-23T16:41:30.177Z] [OMEGA] Tirion supervised session session-failed finished with failed
+[2026-12-23T16:41:30.178Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T16:41:30.180Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T16:41:30.182Z] [VERIFIER] SonarQube PR 13 status OK; targeted issue still open or unknown.
+[2026-12-23T16:41:31.236Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 0
+[2026-12-23T16:41:31.241Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 1
+[2026-12-23T16:41:31.242Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 2
+[2026-12-23T16:41:31.243Z] [OMEGA] Unit resume checkpoint finished at superstep 2
+[2026-12-23T16:44:29.579Z] [TRIAGE] Triaging 12 issues...
+[2026-12-23T16:44:29.589Z] [TRIAGE] Selected 8 issues after triage (configured maximum is 8).
+[2026-12-23T16:44:29.600Z] [TRIAGE] Triaging 12 issues...
+[2026-12-23T16:44:29.601Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T16:44:29.602Z] [TRIAGE] Triaging 4 issues...
+[2026-12-23T16:44:29.603Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T16:44:29.604Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T16:44:29.617Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 2).
+[2026-12-23T16:44:29.619Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 1).
+[2026-12-23T16:44:29.623Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T16:44:29.624Z] [FIXER] Running Tirion for ABC-1 with a configured provider profile
+[2026-12-23T16:44:29.628Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T16:44:29.629Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T16:44:29.630Z] [FIXER] Tirion rate limited; trying the next configured provider if available.
+[2026-12-23T16:44:29.630Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T16:44:29.633Z] [OMEGA] Tirion supervised session session-1 finished with succeeded
+[2026-12-23T16:44:29.637Z] [OMEGA] Tirion supervised session session-failed finished with failed
+[2026-12-23T16:44:29.638Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T16:44:29.641Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T16:44:29.642Z] [VERIFIER] SonarQube PR 13 status OK; targeted issue still open or unknown.
+[2026-12-23T16:44:31.251Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 0
+[2026-12-23T16:44:31.258Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 1
+[2026-12-23T16:44:31.260Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 2
+[2026-12-23T16:44:31.267Z] [OMEGA] Unit resume checkpoint finished at superstep 2
+[2026-12-23T17:30:44.798Z] [TRIAGE] Triaging 12 issues...
+[2026-12-23T17:30:44.815Z] [TRIAGE] Selected 8 issues after triage (configured maximum is 8).
+[2026-12-23T17:30:44.825Z] [TRIAGE] Triaging 12 issues...
+[2026-12-23T17:30:44.828Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T17:30:44.829Z] [TRIAGE] Triaging 4 issues...
+[2026-12-23T17:30:44.830Z] [TRIAGE] Selected 1 issues after triage (configured maximum is 1).
+[2026-12-23T17:30:44.831Z] [SCOUT] Fetching open issues from SonarQube Cloud API...
+[2026-12-23T17:30:44.844Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 2).
+[2026-12-23T17:30:44.845Z] [RETRY] HTTP 429; retrying in 0ms (attempts left: 1).
+[2026-12-23T17:30:44.848Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T17:30:44.849Z] [FIXER] Running Tirion for ABC-1 with a configured provider profile
+[2026-12-23T17:30:44.851Z] [FIXER] Ensuring the configured target repository checkout is present
+[2026-12-23T17:30:44.852Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T17:30:44.853Z] [FIXER] Tirion rate limited; trying the next configured provider if available.
+[2026-12-23T17:30:44.853Z] [FIXER] Running Tirion for ABC-2 with a configured provider profile
+[2026-12-23T17:30:44.854Z] [OMEGA] Tirion supervised session session-1 finished with succeeded
+[2026-12-23T17:30:44.858Z] [OMEGA] Tirion supervised session session-failed finished with failed
+[2026-12-23T17:30:44.859Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T17:30:44.861Z] [VERIFIER] Verifying ABC-1 on night-shift/abc-1
+[2026-12-23T17:30:44.862Z] [VERIFIER] SonarQube PR 13 status OK; targeted issue still open or unknown.
+[2026-12-23T17:30:45.886Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 0
+[2026-12-23T17:30:45.891Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 1
+[2026-12-23T17:30:45.892Z] [OMEGA] Unit resume checkpoint after_superstep at superstep 2
+[2026-12-23T17:30:45.893Z] [OMEGA] Unit resume checkpoint finished at superstep 2
