@@ -63,11 +63,14 @@ async function retryWithBackoff(fn, retries = 5, delay = 1000) {
 }
 
 function safeId(value) {
-  const slug = String(value || 'run').toLowerCase()
+  const candidate = String(value || 'run').toLowerCase()
     .replace(/[^a-z0-9-]+/g, '-')
-    .slice(0, 48)
-    .replace(/^-+/, '')
-    .replace(/-+$/, '') || 'run';
+    .slice(0, 48);
+  let start = 0;
+  let end = candidate.length;
+  while (start < end && candidate.charCodeAt(start) === 45) start += 1;
+  while (end > start && candidate.charCodeAt(end - 1) === 45) end -= 1;
+  const slug = candidate.slice(start, end) || 'run';
   return `${slug}-${require('crypto').createHash('sha256').update(String(value)).digest('hex').slice(0, 10)}`;
 }
 
