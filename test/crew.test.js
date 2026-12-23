@@ -1,7 +1,7 @@
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
-const { redact, safeId, retryWithBackoff } = require('../src/utils');
+const { redact, safeId, retryWithBackoff, createPrivateTempDir, removePrivateTempDir } = require('../src/utils');
 const { Scout, Triage } = require('../src/agents');
 const { Fixer, Verifier, Reporter, tirionFailureCategory } = require('../src/workflow');
 const { readConfig, currentRunId } = require('../src/index');
@@ -19,6 +19,16 @@ describe('Night Shift Crew', () => {
   test('safeId is stable and filesystem-safe', () => {
     expect(safeId('PROJECT:Issue 1')).toBe(safeId('PROJECT:Issue 1'));
     expect(safeId('PROJECT:Issue 1')).toMatch(/^[a-z0-9-]+$/);
+  });
+
+  test('subprocess temp directories are private and removed after use', () => {
+    const directory = createPrivateTempDir();
+    try {
+      expect(fs.statSync(directory).mode & 0o777).toBe(0o700);
+    } finally {
+      removePrivateTempDir(directory);
+    }
+    expect(fs.existsSync(directory)).toBe(false);
   });
 
   test('Triage skips design work and caps at eight', () => {

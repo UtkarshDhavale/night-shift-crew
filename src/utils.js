@@ -1,4 +1,5 @@
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 
 function redact(text) {
@@ -62,8 +63,22 @@ async function retryWithBackoff(fn, retries = 5, delay = 1000) {
 }
 
 function safeId(value) {
-  const slug = String(value || 'run').toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 48) || 'run';
+  const slug = String(value || 'run').toLowerCase()
+    .replace(/[^a-z0-9-]+/g, '-')
+    .slice(0, 48)
+    .replace(/^-+/, '')
+    .replace(/-+$/, '') || 'run';
   return `${slug}-${require('crypto').createHash('sha256').update(String(value)).digest('hex').slice(0, 10)}`;
+}
+
+function createPrivateTempDir(prefix = 'night-shift-') {
+  const directory = fs.mkdtempSync(path.join(os.tmpdir(), prefix));
+  fs.chmodSync(directory, 0o700);
+  return directory;
+}
+
+function removePrivateTempDir(directory) {
+  fs.rmSync(directory, { recursive: true, force: true });
 }
 
 module.exports = {
@@ -72,5 +87,7 @@ module.exports = {
   saveState,
   loadState,
   retryWithBackoff,
-  safeId
+  safeId,
+  createPrivateTempDir,
+  removePrivateTempDir
 };

@@ -2,7 +2,7 @@ const { execFileSync } = require('child_process');
 const axios = require('axios');
 const fs = require('fs');
 const path = require('path');
-const { logMessage, retryWithBackoff, safeId, redact } = require('./utils');
+const { logMessage, retryWithBackoff, safeId, redact, createPrivateTempDir, removePrivateTempDir } = require('./utils');
 
 function tirionFailureCategory(detail = '') {
   const text = String(detail);
@@ -75,34 +75,38 @@ class Fixer {
       'Make the smallest safe fix, add or update a focused test when useful, and do not commit, push, merge, or open a pull request.'
     ].join('\n');
 
-    const baseEnv = { PATH: process.env.PATH, HOME: process.env.HOME };
-    if (process.env.TMPDIR) baseEnv.TMPDIR = process.env.TMPDIR;
+    const privateTempDir = createPrivateTempDir();
+    const baseEnv = { PATH: process.env.PATH, HOME: process.env.HOME, TMPDIR: privateTempDir };
     if (this.geminiApiKey) baseEnv.GEMINI_API_KEY = this.geminiApiKey;
     const profiles = this.providerProfiles.length ? this.providerProfiles : ['google'];
     let tirionError;
-    for (const profile of profiles) {
-      try {
-        logMessage('FIXER', `Running Tirion for ${issue.key} with a configured provider profile`);
-        const args = [
-          '--mode', 'build',
-          '--build-provider-profile', profile,
-          '--build-base-model', this.llmModel,
-          '--prompt-permission-mode', 'allow-and-record',
-          `--allow-network=${this.tirionAllowedDomains.join(',')}`,
-          '--prompt', prompt
-        ];
-        if (this.runTirion) await this.runTirion({ task: prompt, args, profile, targetDir: this.targetDir, env: baseEnv, command: this.tirionBin });
-        else {
-          this.exec(this.tirionBin, args, { cwd: this.targetDir, env: baseEnv });
+    try {
+      for (const profile of profiles) {
+        try {
+          logMessage('FIXER', `Running Tirion for ${issue.key} with a configured provider profile`);
+          const args = [
+            '--mode', 'build',
+            '--build-provider-profile', profile,
+            '--build-base-model', this.llmModel,
+            '--prompt-permission-mode', 'allow-and-record',
+            `--allow-network=${this.tirionAllowedDomains.join(',')}`,
+            '--prompt', prompt
+          ];
+          if (this.runTirion) await this.runTirion({ task: prompt, args, profile, targetDir: this.targetDir, env: baseEnv, command: this.tirionBin });
+          else {
+            this.exec(this.tirionBin, args, { cwd: this.targetDir, env: baseEnv });
+          }
+          tirionError = null;
+          break;
+        } catch (error) {
+          const detail = `${error.stderr || ''} ${error.stdout || ''} ${error.message || ''}`;
+          tirionError = error;
+          const cause = tirionFailureCategory(detail);
+          logMessage('FIXER', `Tirion ${cause}; trying the next configured provider if available.`);
         }
-        tirionError = null;
-        break;
-      } catch (error) {
-        const detail = `${error.stderr || ''} ${error.stdout || ''} ${error.message || ''}`;
-        tirionError = error;
-        const cause = tirionFailureCategory(detail);
-        logMessage('FIXER', `Tirion ${cause}; trying the next configured provider if available.`);
       }
+    } finally {
+      removePrivateTempDir(privateTempDir);
     }
     if (tirionError) throw new Error(`Tirion exhausted configured provider profiles for ${issue.key}`);
 
@@ -155,13 +159,15 @@ class Verifier {
 
     const testFiles = this.exec('git', ['-C', this.targetDir, 'ls-files', '*test*.py', 'tests/**']).trim();
     if (!testFiles) return { success: true, pytest: 'no tests found; skipped' };
-    const safeEnv = { PATH: process.env.PATH, HOME: process.env.HOME };
-    if (process.env.TMPDIR) safeEnv.TMPDIR = process.env.TMPDIR;
+    const privateTempDir = createPrivateTempDir();
+    const safeEnv = { PATH: process.env.PATH, HOME: process.env.HOME, TMPDIR: privateTempDir };
     try {
       this.exec('python3', ['-m', 'pytest', '-q'], { cwd: this.targetDir, env: safeEnv });
       return { success: true, pytest: 'passed without API credentials' };
     } catch (error) {
       return { success: false, reason: `pytest failed without API credentials: ${error.message}` };
+    } finally {
+      removePrivateTempDir(privateTempDir);
     }
   }
 
