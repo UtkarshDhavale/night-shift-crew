@@ -5,4 +5,5 @@ node_modules
 .env.*
 !.env.example
 target_repo
+coverage
 install.sh
