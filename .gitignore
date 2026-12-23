@@ -39,6 +39,8 @@ build/Release
 
 # Dependency directories
 node_modules/
+target_repo/
+runs/state/omega-home/
 jspm_packages/
 
 # Snowpack dependency directory (https://snowpack.dev/)
@@ -52,6 +54,10 @@ web_modules/
 
 # Optional eslint cache
 .eslintcache
+
+# Local runtime output and downloaded installer are not part of the source release.
+/runs/
+/install.sh
 
 # Optional stylelint cache
 .stylelintcache

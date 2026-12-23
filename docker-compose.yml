@@ -1,0 +1,15 @@
+services:
+  nightshift:
+    build: .
+    volumes:
+      - ./:/workspace
+      - nightshift-node-modules:/workspace/node_modules
+      - /dev/null:/workspace/.env:ro
+    env_file: .env
+    environment:
+      - NODE_ENV=development
+      - OMEGA_HOME=/workspace/runs/state/omega-home
+    command: npm start
+
+volumes:
+  nightshift-node-modules:

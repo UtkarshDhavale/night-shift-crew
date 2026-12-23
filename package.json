@@ -1,0 +1,29 @@
+{
+  "name": "night-shift-crew",
+  "version": "1.0.0",
+  "description": "Tech debt night crew Omega agent team",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js --coverage --coverageReporters=lcov --coverageReporters=text"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.9.0",
+    "@future-agi/omega-sdk": "^1.9.0",
+    "@future-agi/omega-memory": "^1.9.0",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverage": true,
+    "coverageDirectory": "coverage",
+    "coverageReporters": ["lcov", "text"]
+  }
+}
